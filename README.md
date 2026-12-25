@@ -13,6 +13,7 @@
 | check | test_sanity.py | `python3 test_sanity.py` |
 | 6 | run_experiments.py | `python3 run_experiments.py` -> results_raw.csv (about 3 min) |
 | 7 | make_results.py | `python3 make_results.py` -> tables and figures |
+| 7b | analyze.py | `python3 analyze.py` -> numbers used in the Discussion |
 | A | train_classifier.py | optional: accuracy.json, then repeat steps 6-7 |
 | B | ppo_baseline.py | optional: PPO water use |
 
