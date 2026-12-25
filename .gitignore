@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+run.log
+series_seed0.json
+model_int8.tflite
+PlantVillage/
